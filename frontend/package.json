@@ -22,6 +22,9 @@
       "react-app/jest"
     ]
   },
+  "devDependencies": {
+    "eslint-plugin-jest": "^28.11.0"
+  },
   "browserslist": {
     "production": [
       ">0.2%",
